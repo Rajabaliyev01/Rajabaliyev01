@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0b1220,55:172554,100:0891b2&height=220&section=header&text=Javohir%20Rajabaliyev&fontSize=44&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Frontend%20%2F%20Full-Stack%20Engineer%20%7C%20React%20%7C%20TypeScript%20%7C%20Firebase&descAlignY=60&descSize=15" alt="Javohir Rajabaliyev — Full-Stack Engineer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0b1220,55:172554,100:0891b2&height=220&section=header&text=Javohir%20Rajabaliyev&fontSize=44&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=QA%20Automation%20Engineer%20(Java)%20%7C%20AI-Assisted%20Developer&descAlignY=60&descSize=15" alt="Javohir Rajabaliyev — QA Automation Engineer (Java)" />
 
   <a href="https://github.com/Rajabaliyev01"><img src="https://img.shields.io/badge/GitHub-View%20my%20work-111827?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
   <a href="https://linkedin.com/in/Rajabaliyev01"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -9,11 +9,11 @@
 
 ## Hi, I'm Javohir 👋
 
-**Full-Stack Software Engineer building scalable, production-ready web products with React, TypeScript, and Firebase.** I turn complex real-world requirements into fast, reliable, and intuitive digital applications — from high-precision enterprise ERPs to multi-vendor digital marketplaces.
+**QA Automation Engineer (Java) & AI-Assisted Developer.** Trained at EPAM Campus in Automated Testing in Java, with hands-on experience in Core Java, JUnit 5, Git/GitHub, test design, and shipping AI-assisted web applications.
 
-- 🔭 **Current Focus:** Building performant web applications with React 19, TypeScript, and modern state architectures.
-- 💼 **Open to:** Full-time & Contract **Remote Software Engineering** roles worldwide.
-- 🌱 **Expanding:** Deepening iOS engineering (SwiftUI), backend microservices, and Automated Testing in Java (EPAM Campus).
+- 🔭 **Current Focus:** Test Automation in Java (JUnit 5, Maven), QA methodologies, and AI-assisted product development.
+- 💼 **Open to:** **QA Automation Engineer (Java)**, **Junior QA**, and **AI-Assisted App Developer** roles (Remote / Hybrid).
+- 🌱 **Expanding:** Advanced Java, Selenium/API test automation, and English communication.
 
 ---
 
